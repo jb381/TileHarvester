@@ -18,6 +18,7 @@ services:
     read_only: true
     tmpfs: [/tmp]
     security_opt: [no-new-privileges:true]
+    mem_limit: 256m
     stop_grace_period: 15s
     healthcheck:
       test: ["CMD", "tileharvester", "health", "--no-check-rate-limit"]
