@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented here, following the Keep a Changelog format.
 
-## [Unreleased]
+## [0.2.0] - 2026-12-12
 
 ### Added
 
@@ -15,6 +15,7 @@ All notable changes to this project are documented here, following the Keep a Ch
 ### Changed
 
 - Leave Strava descriptions untouched for activities with no new Squadrats. When `TH_INCLUDE_SQUADRATINHOS=true`, new Squadratinhos also qualify an activity for annotation.
+- Added a `256m` memory limit to the Docker Compose service.
 
 ## [0.1.0] - 2026-11-26
 

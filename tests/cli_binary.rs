@@ -34,7 +34,7 @@ fn help_and_version_do_not_create_database() {
         .arg("--version")
         .assert()
         .success()
-        .stdout("tileharvester v0.1.0\n");
+        .stdout(format!("tileharvester v{}\n", env!("CARGO_PKG_VERSION")));
     assert!(!Settings::with_data_dir(dir.path()).db_path().exists());
 }
 
