@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here, following the Keep a Changelog format.
 
+## [0.2.1] - 2026-12-21
+
+### Fixed
+
+- Updated the macOS release binary runner from retired `macos-14` to `macos-latest` so tagged releases publish cleanly (`v0.2.0` skipped the GitHub Release step after `macos-14` was cancelled).
+
 ## [0.2.0] - 2026-12-12
 
 ### Added
