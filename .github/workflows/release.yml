@@ -22,7 +22,7 @@ jobs:
             musl: true
             cc: musl-gcc
           - target: aarch64-apple-darwin
-            os: macos-14
+            os: macos-latest
             musl: false
     runs-on: ${{ matrix.os }}
     steps:
